@@ -1,6 +1,6 @@
 
-const CACHE = 'fidgem-1d011caec792';
-const FILES = ["./","assets/index-7Tut4v6o.js","assets/index-DCT4oyrC.css","assets/worker-BquLo9Q9.js","index.html","icon-192.png","icon-512.png","manifest.webmanifest"];
+const CACHE = 'fidgem-ed32ba814327';
+const FILES = ["./","assets/index-Btm5VJwQ.js","assets/index-VRhvIKTt.css","assets/worker-BquLo9Q9.js","index.html","icon-192.png","icon-512.png","manifest.webmanifest"];
 self.addEventListener('install', (e) => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)));
